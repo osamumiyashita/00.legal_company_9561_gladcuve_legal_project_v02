@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9561 グラッドキューブ 契約概要</title>
+    <style>
+/* === main.css === */
+{{MAIN_CSS}}
+/* === button.css === */
+{{BUTTON_CSS}}
+/* === timestamp.css === */
+{{TIMESTAMP_CSS}}
+    </style>
+</head>
+<body>
+    <!-- Toolbar (hidden in print) -->
+    <div class="toolbar no-print">
+        <button class="btn-update" id="btnUpdate" onclick="updateData()">
+            <span class="icon">&#x21bb;</span>
+            データを更新
+        </button>
+        <span class="status-message" id="statusMsg"></span>
+
+        <div class="version-selector">
+            <label for="timestampSelect">バージョン:</label>
+            <select id="timestampSelect">
+                <option value="latest">最新版</option>
+                {{TIMESTAMP_OPTIONS}}
+            </select>
+            <button class="btn-view" id="btnView" onclick="viewVersion()">表示</button>
+            <span class="version-indicator" id="versionInfo">{{VERSION_INFO}}</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="page-container">
+        <h1>9561 グラッドキューブ 契約概要</h1>
+        <div class="meta-info">{{META_INFO}}</div>
+
+        <!-- Section 1: 契約概要 -->
+        <div class="section">
+            <h2>契約概要</h2>
+            {{CONTRACT_TABLE}}
+        </div>
+
+        <!-- Section 2: スケジュール -->
+        <div class="section">
+            <h2>四半期レポート スケジュール</h2>
+            {{SCHEDULE_TABLE}}
+        </div>
+
+        <!-- Section 3: TODO -->
+        <div class="section">
+            <h2>契約関連 TODO</h2>
+            {{TODO_TABLE}}
+        </div>
+    </div>
+
+    <script>
+{{APP_JS}}
+    </script>
+</body>
+</html>

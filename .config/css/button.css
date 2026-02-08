@@ -1,0 +1,66 @@
+/* Update Button Styles */
+
+.toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #fff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.btn-update {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 16px;
+    background: #2b6cb0;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-family: "Meiryo", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-update:hover {
+    background: #2c5282;
+}
+
+.btn-update:active {
+    background: #1a365d;
+}
+
+.btn-update:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+}
+
+.btn-update .icon {
+    font-size: 14px;
+}
+
+/* Status message */
+.status-message {
+    font-size: 11px;
+    color: #4a5568;
+    transition: opacity 0.3s;
+}
+
+.status-message.success {
+    color: #276749;
+}
+
+.status-message.error {
+    color: #c53030;
+}
+
+.status-message.info {
+    color: #2b6cb0;
+}

@@ -1,0 +1,63 @@
+/* Timestamp Version Selector Styles */
+
+.version-selector {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+}
+
+.version-selector label {
+    font-size: 11px;
+    color: #4a5568;
+    font-weight: 600;
+}
+
+.version-selector select {
+    padding: 4px 8px;
+    border: 1px solid #d2d6dc;
+    border-radius: 4px;
+    font-size: 11px;
+    font-family: "Meiryo", sans-serif;
+    background: #fff;
+    color: #2d3748;
+    cursor: pointer;
+    min-width: 200px;
+}
+
+.version-selector select:focus {
+    outline: none;
+    border-color: #3182ce;
+    box-shadow: 0 0 0 2px rgba(49, 130, 206, 0.2);
+}
+
+.btn-view {
+    padding: 4px 12px;
+    background: #48bb78;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 11px;
+    font-family: "Meiryo", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-view:hover {
+    background: #38a169;
+}
+
+.btn-view:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+}
+
+/* Current version indicator */
+.version-indicator {
+    font-size: 10px;
+    color: #718096;
+    padding: 2px 6px;
+    background: #edf2f7;
+    border-radius: 3px;
+}

@@ -152,4 +152,10 @@ All source files (except Excel and HTML output) go into `.config/` subfolder. Gi
 **Result:** `http://localhost:8561` で修正済みコードが動作。Excel を開いたまま「データを更新」ボタンが正常動作。
 
 
-# please init git and main and create branch for CD and commit and push  https://github.com/osamumiyashita/00.legal_company_9561_gladcuve_legal_project_v02
+### Git Setup (DONE 2026-02-08 15:00)
+
+- `git init` in project_v02/ (scoped to this folder, not parent Obsidian vault)
+- Branch `main`: initial commit (15 files, 1740 insertions)
+- Branch `CD`: created from main, pushed
+- Remote: https://github.com/osamumiyashita/00.legal_company_9561_gladcuve_legal_project_v02
+- Both branches pushed with `-u` tracking

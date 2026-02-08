@@ -4,3 +4,4 @@ __pycache__/
 output.html
 .config/db/
 Pasted image *.png
+.playwright-mcp/
